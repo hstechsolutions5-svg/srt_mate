@@ -34,21 +34,6 @@ SRT Mate is a clean, lightweight Flutter mobile utility for opening, reading, ed
 
 ---
 
-## 🎨 Brand Identity
-
-| Token | Hex |
-| --- | --- |
-| Midnight Navy | `#0B1F4D` |
-| Royal Blue | `#114DCE` |
-| Horizon Blue | `#1E88FF` |
-| Aqua Teal | `#18C6C8` |
-| Bright Cyan | `#35D7E7` |
-| Soft Ice | `#F5F8FC` |
-
-- **Typography:** `Sora` (headings) & `Manrope` (body)
-
----
-
 ## 📁 Project Structure
 
 ```text
